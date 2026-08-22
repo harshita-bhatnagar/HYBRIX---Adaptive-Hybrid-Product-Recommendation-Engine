@@ -1,0 +1,14 @@
+# Core
+pandas>=2.0
+numpy>=1.24
+
+# Collaborative Filtering
+scikit-surprise>=1.1.3
+
+# Content-Based Filtering / Evaluation
+scikit-learn>=1.3
+
+# Optional CBF upgrade (Section 6) — semantic embeddings instead of TF-IDF
+# sentence-transformers>=2.2
+
+pyarrow>=14.0

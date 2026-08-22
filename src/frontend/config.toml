@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#65743A"
+backgroundColor = "#F7F8F3"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#293020"
+font = "sans serif"
+
+[client]
+# "minimal" hides the floating Streamlit toolbar (Deploy button, etc.)
+# in the top-right corner. Set back to "auto" if you want it during dev.
+toolbarMode = "minimal"

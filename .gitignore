@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python/Jupyter temporary files
+.ipynb_checkpoints/
+
+# Large generated model/cache files
+*.pkl
+*.parquet
+*.npz
+
+# Large/raw datasets
+*.csv
+*.xlsx
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
