@@ -660,6 +660,7 @@ UPES, Dehradun
 
 B.Tech — Computer Science & Engineering  
 UPES, Dehradun
+
 ---
 
 ## ⭐ Project
