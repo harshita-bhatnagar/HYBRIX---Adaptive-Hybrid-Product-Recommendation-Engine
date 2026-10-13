@@ -656,6 +656,10 @@ The complete literature review and technical implementation documentation are ma
 B.Tech — Computer Science & Engineering  
 UPES, Dehradun
 
+**Bhavya Singh**
+
+B.Tech — Computer Science & Engineering  
+UPES, Dehradun
 ---
 
 ## ⭐ Project
